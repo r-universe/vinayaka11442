@@ -5,6 +5,9 @@
 [submodule "CANE"]
 	path = CANE
 	url = https://github.com/vinayaka11442/cane
+[submodule "HMRisk"]
+	path = HMRisk
+	url = https://github.com/cran/HMRisk
 [submodule "NPBBBDAefficiency"]
 	path = NPBBBDAefficiency
 	url = https://github.com/cran/NPBBBDAefficiency
